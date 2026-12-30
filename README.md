@@ -22,3 +22,8 @@ Shinas Vocational College, Level One English Preparatory Programme, Term 2, 2026
 Each command needs `site.env` (see `PUBLISHING.md`, part 2). A first password is shown once and must be changed at the first login.
 
 Each course or term needs its own database.
+
+## Classroom copy (no login, no internet)
+
+`docs/index.html` is one file for students and the smart board. `docs/teacher.html` can also change dates and download new copies.
+Student texts stay on the student's own device. `npm run offline` builds both files from the same pages; the course content is in `offline/course.json` (keep it the same as `supabase/seed.sql`).

@@ -5,7 +5,7 @@ import {
   Users, Wrench, type LucideIcon,
 } from "lucide-react";
 import { dateRange } from "@/lib/dates";
-import { eventsInWeek, getWeekContent, type CourseEvent, type Lesson, type Skill, type Week } from "@/lib/course";
+import { eventsInWeek, getWeekContent, type CourseEvent, type Lesson, type Outcome, type Skill, type Week } from "@/lib/course";
 
 export const skillIcons: Record<Skill | "revision", LucideIcon> = {
   listening: Headphones, reading: BookOpen, speaking: Mic, writing: PenLine, grammar: Wrench, revision: Repeat,
@@ -56,8 +56,13 @@ function LessonCard({ lesson }: { lesson: Lesson }) {
   );
 }
 
-export async function WeekView({ week, events, label }: { week: Week; events: CourseEvent[]; label?: string }) {
-  const { lessons, outcomes } = await getWeekContent(week.week_no);
+type WeekProps = { week: Week; events: CourseEvent[]; label?: string };
+
+export async function WeekView(props: WeekProps) {
+  return <WeekDetails {...props} {...await getWeekContent(props.week.week_no)} />;
+}
+
+export function WeekDetails({ week, events, label, lessons, outcomes }: WeekProps & { lessons: Lesson[]; outcomes: Outcome[] }) {
   const here = eventsInWeek(week, events);
   const pictures = unitPictures[week.units[0]] ?? examPicture;
   return (

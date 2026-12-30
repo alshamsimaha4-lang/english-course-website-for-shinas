@@ -1,0 +1,2759 @@
+{
+    "terms": [
+        {
+            "id": 1,
+            "kind": "noun",
+            "unit": 1,
+            "word": "greeting",
+            "definition": "words you say when you meet someone"
+        },
+        {
+            "id": 2,
+            "kind": "noun",
+            "unit": 1,
+            "word": "consultant",
+            "definition": "a person who gives expert help to companies"
+        },
+        {
+            "id": 3,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "informal",
+            "definition": "relaxed; for friends and family"
+        },
+        {
+            "id": 4,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "formal",
+            "definition": "very polite; for work or important events"
+        },
+        {
+            "id": 5,
+            "kind": "noun",
+            "unit": 1,
+            "word": "strangers",
+            "definition": "people you do not know"
+        },
+        {
+            "id": 6,
+            "kind": "noun",
+            "unit": 1,
+            "word": "culture",
+            "definition": "the way of life of a group of people"
+        },
+        {
+            "id": 7,
+            "kind": "noun",
+            "unit": 1,
+            "word": "relationships",
+            "definition": "how people know and feel about each other"
+        },
+        {
+            "id": 8,
+            "kind": "noun",
+            "unit": 1,
+            "word": "business",
+            "definition": "the work of buying and selling"
+        },
+        {
+            "id": 9,
+            "kind": "noun",
+            "unit": 1,
+            "word": "tradition",
+            "definition": "something people have done for a long time"
+        },
+        {
+            "id": 10,
+            "kind": "verb",
+            "unit": 1,
+            "word": "bowing",
+            "definition": "bending your head or body to show respect"
+        },
+        {
+            "id": 11,
+            "kind": "noun",
+            "unit": 1,
+            "word": "handicrafts",
+            "definition": "things people make with their hands"
+        },
+        {
+            "id": 12,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "respectful",
+            "definition": "polite and kind to other people"
+        },
+        {
+            "id": 13,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "patient",
+            "definition": "able to wait and stay calm"
+        },
+        {
+            "id": 14,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "honest",
+            "definition": "always telling the truth"
+        },
+        {
+            "id": 15,
+            "kind": "noun",
+            "unit": 1,
+            "word": "warrior",
+            "definition": "a strong fighter from the past"
+        },
+        {
+            "id": 16,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "diverse",
+            "definition": "of many different kinds"
+        },
+        {
+            "id": 17,
+            "kind": "noun",
+            "unit": 1,
+            "word": "customs",
+            "definition": "things that people in one country usually do"
+        },
+        {
+            "id": 18,
+            "kind": "noun",
+            "unit": 1,
+            "word": "unity",
+            "definition": "when people are together as one"
+        },
+        {
+            "id": 19,
+            "kind": "noun",
+            "unit": 1,
+            "word": "foreheads",
+            "definition": "the top parts of faces, above the eyes"
+        },
+        {
+            "id": 20,
+            "kind": "noun",
+            "unit": 1,
+            "word": "cheek",
+            "definition": "the soft side of your face"
+        },
+        {
+            "id": 21,
+            "kind": "verb",
+            "unit": 1,
+            "word": "nod",
+            "definition": "to move your head up and down to say yes"
+        },
+        {
+            "id": 22,
+            "kind": "noun",
+            "unit": 1,
+            "word": "breath",
+            "definition": "the air that goes in and out of your body"
+        },
+        {
+            "id": 23,
+            "kind": "noun",
+            "unit": 1,
+            "word": "universe",
+            "definition": "all the stars, planets and space"
+        },
+        {
+            "id": 24,
+            "kind": "noun",
+            "unit": 1,
+            "word": "impression",
+            "definition": "what people think when they first meet you"
+        },
+        {
+            "id": 25,
+            "kind": "noun",
+            "unit": 1,
+            "word": "opinion",
+            "definition": "what you think about something"
+        },
+        {
+            "id": 26,
+            "kind": "noun",
+            "unit": 1,
+            "word": "attention",
+            "definition": "when you listen or look carefully"
+        },
+        {
+            "id": 27,
+            "kind": "noun",
+            "unit": 1,
+            "word": "frequency",
+            "definition": "how often something happens"
+        },
+        {
+            "id": 28,
+            "kind": "noun",
+            "unit": 1,
+            "word": "distance",
+            "definition": "how far it is between two places"
+        },
+        {
+            "id": 29,
+            "kind": "noun",
+            "unit": 1,
+            "word": "possession",
+            "definition": "something that you own"
+        },
+        {
+            "id": 30,
+            "kind": "noun",
+            "unit": 1,
+            "word": "quantity",
+            "definition": "how many or how much"
+        },
+        {
+            "id": 31,
+            "kind": "noun",
+            "unit": 1,
+            "word": "duration",
+            "definition": "how long something takes"
+        },
+        {
+            "id": 32,
+            "kind": "noun",
+            "unit": 1,
+            "word": "weather",
+            "definition": "sun, rain, wind or clouds"
+        },
+        {
+            "id": 33,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "famous",
+            "definition": "known by many people"
+        },
+        {
+            "id": 34,
+            "kind": "noun",
+            "unit": 1,
+            "word": "pyramids",
+            "definition": "very old, large stone buildings in Egypt"
+        },
+        {
+            "id": 35,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "ancient",
+            "definition": "very, very old"
+        },
+        {
+            "id": 36,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "coastal",
+            "definition": "near the sea"
+        },
+        {
+            "id": 37,
+            "kind": "noun",
+            "unit": 1,
+            "word": "sibling",
+            "definition": "a brother or a sister"
+        },
+        {
+            "id": 38,
+            "kind": "noun",
+            "unit": 1,
+            "word": "blessing",
+            "definition": "something good that you are thankful for"
+        },
+        {
+            "id": 39,
+            "kind": "noun",
+            "unit": 1,
+            "word": "wildlife",
+            "definition": "animals and plants that live in nature"
+        },
+        {
+            "id": 40,
+            "kind": "noun",
+            "unit": 1,
+            "word": "environment",
+            "definition": "the air, water and land around us"
+        },
+        {
+            "id": 41,
+            "kind": "noun",
+            "unit": 1,
+            "word": "port",
+            "definition": "a place where ships stop"
+        },
+        {
+            "id": 42,
+            "kind": "adjective",
+            "unit": 1,
+            "word": "sustainable",
+            "definition": "able to continue without hurting nature"
+        },
+        {
+            "id": 43,
+            "kind": "verb",
+            "unit": 1,
+            "word": "prefer",
+            "definition": "to like one thing more than another"
+        },
+        {
+            "id": 44,
+            "kind": "noun",
+            "unit": 2,
+            "word": "traits",
+            "definition": "words for what a person is like: kind, brave"
+        },
+        {
+            "id": 45,
+            "kind": "noun",
+            "unit": 2,
+            "word": "scientist",
+            "definition": "a person who studies nature and does tests"
+        },
+        {
+            "id": 46,
+            "kind": "noun",
+            "unit": 2,
+            "word": "institute",
+            "definition": "a place where people study or do research"
+        },
+        {
+            "id": 47,
+            "kind": "adjective",
+            "unit": 2,
+            "word": "global",
+            "definition": "about the whole world"
+        },
+        {
+            "id": 48,
+            "kind": "adjective",
+            "unit": 2,
+            "word": "curious",
+            "definition": "wanting to know and learn new things"
+        },
+        {
+            "id": 49,
+            "kind": "adjective",
+            "unit": 2,
+            "word": "patient",
+            "definition": "able to wait and stay calm"
+        },
+        {
+            "id": 50,
+            "kind": "noun",
+            "unit": 2,
+            "word": "experiment",
+            "definition": "a test to learn something new"
+        },
+        {
+            "id": 51,
+            "kind": "noun",
+            "unit": 2,
+            "word": "picnics",
+            "definition": "meals that people eat outside"
+        },
+        {
+            "id": 52,
+            "kind": "noun",
+            "unit": 2,
+            "word": "engineer",
+            "definition": "a person who designs machines, roads or buildings"
+        },
+        {
+            "id": 53,
+            "kind": "noun",
+            "unit": 2,
+            "word": "entrepreneur",
+            "definition": "a person who starts their own business"
+        },
+        {
+            "id": 54,
+            "kind": "noun",
+            "unit": 2,
+            "word": "ministry",
+            "definition": "a large government office"
+        },
+        {
+            "id": 55,
+            "kind": "adjective",
+            "unit": 2,
+            "word": "eco-friendly",
+            "definition": "good for nature"
+        },
+        {
+            "id": 56,
+            "kind": "noun",
+            "unit": 2,
+            "word": "electricity",
+            "definition": "the power for lights and computers"
+        },
+        {
+            "id": 57,
+            "kind": "noun",
+            "unit": 2,
+            "word": "products",
+            "definition": "things that companies make and sell"
+        },
+        {
+            "id": 58,
+            "kind": "verb",
+            "unit": 2,
+            "word": "harm",
+            "definition": "to hurt someone or something"
+        },
+        {
+            "id": 59,
+            "kind": "noun",
+            "unit": 2,
+            "word": "energy",
+            "definition": "the power that makes things work"
+        },
+        {
+            "id": 60,
+            "kind": "noun",
+            "unit": 2,
+            "word": "agriculture",
+            "definition": "the work of farming"
+        },
+        {
+            "id": 61,
+            "kind": "noun",
+            "unit": 2,
+            "word": "soil",
+            "definition": "the earth where trees and flowers grow"
+        },
+        {
+            "id": 62,
+            "kind": "noun",
+            "unit": 2,
+            "word": "plants",
+            "definition": "living things with leaves and roots"
+        },
+        {
+            "id": 63,
+            "kind": "verb",
+            "unit": 2,
+            "word": "solve",
+            "definition": "to find the answer to a problem"
+        },
+        {
+            "id": 64,
+            "kind": "noun",
+            "unit": 2,
+            "word": "production",
+            "definition": "the work of making things in a factory"
+        },
+        {
+            "id": 65,
+            "kind": "verb",
+            "unit": 2,
+            "word": "inspire",
+            "definition": "to make someone want to do something good"
+        },
+        {
+            "id": 66,
+            "kind": "noun",
+            "unit": 2,
+            "word": "pastries",
+            "definition": "small sweet cakes from a bakery"
+        },
+        {
+            "id": 67,
+            "kind": "noun",
+            "unit": 2,
+            "word": "welder",
+            "definition": "a person who joins metal using heat"
+        },
+        {
+            "id": 68,
+            "kind": "noun",
+            "unit": 2,
+            "word": "metal",
+            "definition": "a hard material, such as iron or gold"
+        },
+        {
+            "id": 69,
+            "kind": "noun",
+            "unit": 2,
+            "word": "tourists",
+            "definition": "people who visit a place on holiday"
+        },
+        {
+            "id": 70,
+            "kind": "verb",
+            "unit": 2,
+            "word": "admire",
+            "definition": "to think someone is very good"
+        },
+        {
+            "id": 71,
+            "kind": "noun",
+            "unit": 2,
+            "word": "gear",
+            "definition": "the clothes and things you need for a job"
+        },
+        {
+            "id": 72,
+            "kind": "noun",
+            "unit": 2,
+            "word": "circuits",
+            "definition": "paths that electric power moves around"
+        },
+        {
+            "id": 73,
+            "kind": "adjective",
+            "unit": 2,
+            "word": "adaptable",
+            "definition": "able to change easily in a new situation"
+        },
+        {
+            "id": 74,
+            "kind": "verb",
+            "unit": 2,
+            "word": "hiring",
+            "definition": "giving someone a job"
+        },
+        {
+            "id": 75,
+            "kind": "adjective",
+            "unit": 2,
+            "word": "honest",
+            "definition": "always telling the truth"
+        },
+        {
+            "id": 76,
+            "kind": "noun",
+            "unit": 2,
+            "word": "qualification",
+            "definition": "a certificate or diploma you get after study"
+        },
+        {
+            "id": 77,
+            "kind": "noun",
+            "unit": 2,
+            "word": "maintenance",
+            "definition": "work to keep things in good condition"
+        },
+        {
+            "id": 78,
+            "kind": "noun",
+            "unit": 2,
+            "word": "resume",
+            "definition": "a paper about your studies and jobs; a CV"
+        },
+        {
+            "id": 79,
+            "kind": "noun",
+            "unit": 2,
+            "word": "schedule",
+            "definition": "a plan with times"
+        },
+        {
+            "id": 80,
+            "kind": "noun",
+            "unit": 2,
+            "word": "architect",
+            "definition": "a person who designs buildings"
+        },
+        {
+            "id": 81,
+            "kind": "noun",
+            "unit": 2,
+            "word": "carpenter",
+            "definition": "a person who makes things from wood"
+        },
+        {
+            "id": 82,
+            "kind": "noun",
+            "unit": 2,
+            "word": "marine navigator",
+            "definition": "a person who guides ships at sea"
+        },
+        {
+            "id": 83,
+            "kind": "noun",
+            "unit": 2,
+            "word": "shop assistant",
+            "definition": "a person who helps customers in a store"
+        },
+        {
+            "id": 84,
+            "kind": "noun",
+            "unit": 2,
+            "word": "waiter",
+            "definition": "a person who brings food in a restaurant"
+        },
+        {
+            "id": 85,
+            "kind": "adjective",
+            "unit": 2,
+            "word": "brave",
+            "definition": "not afraid of danger"
+        },
+        {
+            "id": 86,
+            "kind": "noun",
+            "unit": 3,
+            "word": "precautions",
+            "definition": "things you do before work to stay safe"
+        },
+        {
+            "id": 87,
+            "kind": "noun",
+            "unit": 3,
+            "word": "equipment",
+            "definition": "the tools and things you need for a job"
+        },
+        {
+            "id": 88,
+            "kind": "noun",
+            "unit": 3,
+            "word": "gloves",
+            "definition": "you wear these on your hands"
+        },
+        {
+            "id": 89,
+            "kind": "noun",
+            "unit": 3,
+            "word": "helmet",
+            "definition": "a hard hat to protect your head"
+        },
+        {
+            "id": 90,
+            "kind": "noun",
+            "unit": 3,
+            "word": "goggles",
+            "definition": "special glasses to protect your eyes"
+        },
+        {
+            "id": 91,
+            "kind": "noun",
+            "unit": 3,
+            "word": "mask",
+            "definition": "you wear this over your nose and mouth"
+        },
+        {
+            "id": 92,
+            "kind": "noun",
+            "unit": 3,
+            "word": "overalls",
+            "definition": "work clothes that cover your body"
+        },
+        {
+            "id": 93,
+            "kind": "noun",
+            "unit": 3,
+            "word": "plumber",
+            "definition": "a person who repairs water pipes"
+        },
+        {
+            "id": 94,
+            "kind": "noun",
+            "unit": 3,
+            "word": "electric shock",
+            "definition": "pain when power goes through your body"
+        },
+        {
+            "id": 95,
+            "kind": "noun",
+            "unit": 3,
+            "word": "warning",
+            "definition": "words or a sign about danger"
+        },
+        {
+            "id": 96,
+            "kind": "noun",
+            "unit": 3,
+            "word": "tradition",
+            "definition": "something people have done for a long time"
+        },
+        {
+            "id": 97,
+            "kind": "adjective",
+            "unit": 3,
+            "word": "casual",
+            "definition": "relaxed and comfortable; not formal"
+        },
+        {
+            "id": 98,
+            "kind": "verb",
+            "unit": 3,
+            "word": "prevent",
+            "definition": "to stop something before it happens"
+        },
+        {
+            "id": 99,
+            "kind": "verb",
+            "unit": 3,
+            "word": "protect",
+            "definition": "to keep someone or something safe"
+        },
+        {
+            "id": 100,
+            "kind": "noun",
+            "unit": 3,
+            "word": "occasions",
+            "definition": "special times, such as weddings or Eid"
+        },
+        {
+            "id": 101,
+            "kind": "noun",
+            "unit": 3,
+            "word": "hazards",
+            "definition": "things that can hurt you"
+        },
+        {
+            "id": 102,
+            "kind": "noun",
+            "unit": 3,
+            "word": "emergency alarm",
+            "definition": "a loud sound that tells you to leave"
+        },
+        {
+            "id": 103,
+            "kind": "noun",
+            "unit": 3,
+            "word": "dust",
+            "definition": "very small, dry bits of dirt in the air"
+        },
+        {
+            "id": 104,
+            "kind": "noun",
+            "unit": 3,
+            "word": "construction",
+            "definition": "the work of making buildings and roads"
+        },
+        {
+            "id": 105,
+            "kind": "noun",
+            "unit": 3,
+            "word": "events",
+            "definition": "planned activities, such as parties or meetings"
+        },
+        {
+            "id": 106,
+            "kind": "adjective",
+            "unit": 3,
+            "word": "visible",
+            "definition": "easy to see"
+        },
+        {
+            "id": 107,
+            "kind": "adjective",
+            "unit": 3,
+            "word": "elegant",
+            "definition": "beautiful and in good style"
+        },
+        {
+            "id": 108,
+            "kind": "noun",
+            "unit": 3,
+            "word": "symbols",
+            "definition": "simple pictures that have a meaning"
+        },
+        {
+            "id": 109,
+            "kind": "noun",
+            "unit": 3,
+            "word": "caution",
+            "definition": "great care, because there may be danger"
+        },
+        {
+            "id": 110,
+            "kind": "adjective",
+            "unit": 3,
+            "word": "mandatory",
+            "definition": "you must do it; it is a rule"
+        },
+        {
+            "id": 111,
+            "kind": "noun",
+            "unit": 3,
+            "word": "traffic",
+            "definition": "all the cars and trucks on the road"
+        },
+        {
+            "id": 112,
+            "kind": "noun",
+            "unit": 3,
+            "word": "paint spray respirator",
+            "definition": "a special mask you wear to colour cars or walls"
+        },
+        {
+            "id": 113,
+            "kind": "adjective",
+            "unit": 3,
+            "word": "poisonous",
+            "definition": "can make you very sick or kill you"
+        },
+        {
+            "id": 114,
+            "kind": "noun",
+            "unit": 3,
+            "word": "injury",
+            "definition": "a cut, a broken bone or other body damage"
+        },
+        {
+            "id": 115,
+            "kind": "noun",
+            "unit": 3,
+            "word": "machinery",
+            "definition": "big things with engines, used for heavy work"
+        },
+        {
+            "id": 116,
+            "kind": "noun",
+            "unit": 3,
+            "word": "medical supplies",
+            "definition": "things a doctor or nurse uses"
+        },
+        {
+            "id": 117,
+            "kind": "noun",
+            "unit": 3,
+            "word": "permission",
+            "definition": "when someone says you can do something"
+        },
+        {
+            "id": 118,
+            "kind": "noun",
+            "unit": 3,
+            "word": "high voltage",
+            "definition": "very strong electric power"
+        },
+        {
+            "id": 119,
+            "kind": "noun",
+            "unit": 3,
+            "word": "flammable materials",
+            "definition": "things that catch fire easily"
+        },
+        {
+            "id": 120,
+            "kind": "noun",
+            "unit": 3,
+            "word": "sparks",
+            "definition": "tiny, hot, bright pieces of fire"
+        },
+        {
+            "id": 121,
+            "kind": "verb",
+            "unit": 3,
+            "word": "burn",
+            "definition": "to hurt or damage something with fire or heat"
+        },
+        {
+            "id": 122,
+            "kind": "noun",
+            "unit": 3,
+            "word": "automotive workshop",
+            "definition": "a place where people repair cars"
+        },
+        {
+            "id": 123,
+            "kind": "noun",
+            "unit": 3,
+            "word": "commitment",
+            "definition": "a promise to always work hard at something"
+        },
+        {
+            "id": 124,
+            "kind": "noun",
+            "unit": 3,
+            "word": "safety signs",
+            "definition": "pictures that show danger or rules at work"
+        },
+        {
+            "id": 125,
+            "kind": "noun",
+            "unit": 3,
+            "word": "welding",
+            "definition": "joining metal using heat"
+        },
+        {
+            "id": 126,
+            "kind": "noun",
+            "unit": 3,
+            "word": "fire extinguisher",
+            "definition": "a red container that stops things burning"
+        },
+        {
+            "id": 127,
+            "kind": "noun",
+            "unit": 3,
+            "word": "safety measures",
+            "definition": "actions and rules that keep people from danger"
+        },
+        {
+            "id": 128,
+            "kind": "adjective",
+            "unit": 3,
+            "word": "marine",
+            "definition": "about the sea"
+        },
+        {
+            "id": 129,
+            "kind": "noun",
+            "unit": 3,
+            "word": "lifebuoy",
+            "definition": "a ring you throw to a person in the water"
+        },
+        {
+            "id": 130,
+            "kind": "noun",
+            "unit": 3,
+            "word": "immersion suit",
+            "definition": "clothes that keep you warm in cold sea water"
+        },
+        {
+            "id": 131,
+            "kind": "noun",
+            "unit": 3,
+            "word": "floating lifeline",
+            "definition": "a long rope that helps people in the water"
+        },
+        {
+            "id": 132,
+            "kind": "verb",
+            "unit": 3,
+            "word": "sail",
+            "definition": "to travel on water in a ship or boat"
+        },
+        {
+            "id": 133,
+            "kind": "noun",
+            "unit": 3,
+            "word": "crew",
+            "definition": "the people who work on a ship or plane"
+        },
+        {
+            "id": 134,
+            "kind": "noun",
+            "unit": 3,
+            "word": "emergency",
+            "definition": "a sudden, dangerous time when you need help fast"
+        },
+        {
+            "id": 135,
+            "kind": "verb",
+            "unit": 3,
+            "word": "refuse",
+            "definition": "to say no"
+        },
+        {
+            "id": 136,
+            "kind": "noun",
+            "unit": 3,
+            "word": "request",
+            "definition": "a polite question to get something"
+        },
+        {
+            "id": 137,
+            "kind": "noun",
+            "unit": 3,
+            "word": "obligation",
+            "definition": "something you must do"
+        },
+        {
+            "id": 138,
+            "kind": "noun",
+            "unit": 3,
+            "word": "construction site",
+            "definition": "a place where people are making a building"
+        },
+        {
+            "id": 139,
+            "kind": "noun",
+            "unit": 3,
+            "word": "first aid kit",
+            "definition": "a box with bandages and medicine"
+        },
+        {
+            "id": 140,
+            "kind": "noun",
+            "unit": 4,
+            "word": "occupation",
+            "definition": "a person’s job"
+        },
+        {
+            "id": 141,
+            "kind": "verb",
+            "unit": 4,
+            "word": "maintaining",
+            "definition": "keeping something in good condition"
+        },
+        {
+            "id": 142,
+            "kind": "verb",
+            "unit": 4,
+            "word": "repairing",
+            "definition": "making a broken thing work again"
+        },
+        {
+            "id": 143,
+            "kind": "adjective",
+            "unit": 4,
+            "word": "various",
+            "definition": "many different"
+        },
+        {
+            "id": 144,
+            "kind": "noun",
+            "unit": 4,
+            "word": "grandchildren",
+            "definition": "the children of your son or daughter"
+        },
+        {
+            "id": 145,
+            "kind": "noun",
+            "unit": 4,
+            "word": "field",
+            "definition": "an area of work or study"
+        },
+        {
+            "id": 146,
+            "kind": "noun",
+            "unit": 4,
+            "word": "administration",
+            "definition": "office work that helps a company run"
+        },
+        {
+            "id": 147,
+            "kind": "noun",
+            "unit": 4,
+            "word": "championship",
+            "definition": "a big competition to find the best team"
+        },
+        {
+            "id": 148,
+            "kind": "noun",
+            "unit": 4,
+            "word": "soccer",
+            "definition": "another word for football"
+        },
+        {
+            "id": 149,
+            "kind": "noun",
+            "unit": 4,
+            "word": "graduation",
+            "definition": "when you finish college and get your diploma"
+        },
+        {
+            "id": 150,
+            "kind": "noun",
+            "unit": 4,
+            "word": "marketing",
+            "definition": "the work of telling people about products"
+        },
+        {
+            "id": 151,
+            "kind": "noun",
+            "unit": 4,
+            "word": "experience",
+            "definition": "what you know from doing a job"
+        },
+        {
+            "id": 152,
+            "kind": "noun",
+            "unit": 4,
+            "word": "hobby",
+            "definition": "something you enjoy in your free time"
+        },
+        {
+            "id": 153,
+            "kind": "noun",
+            "unit": 4,
+            "word": "marital status",
+            "definition": "if you are married or single"
+        },
+        {
+            "id": 154,
+            "kind": "noun",
+            "unit": 4,
+            "word": "personality",
+            "definition": "what a person is like: kind, shy, funny"
+        },
+        {
+            "id": 155,
+            "kind": "noun",
+            "unit": 4,
+            "word": "grandparents",
+            "definition": "your mother’s or father’s parents"
+        },
+        {
+            "id": 156,
+            "kind": "noun",
+            "unit": 4,
+            "word": "siblings",
+            "definition": "brothers and sisters"
+        },
+        {
+            "id": 157,
+            "kind": "noun",
+            "unit": 4,
+            "word": "aunt",
+            "definition": "your mother’s or father’s sister"
+        },
+        {
+            "id": 158,
+            "kind": "noun",
+            "unit": 4,
+            "word": "uncle",
+            "definition": "your mother’s or father’s brother"
+        },
+        {
+            "id": 159,
+            "kind": "noun",
+            "unit": 4,
+            "word": "cousin",
+            "definition": "the child of your aunt or uncle"
+        },
+        {
+            "id": 160,
+            "kind": "adjective",
+            "unit": 4,
+            "word": "retired",
+            "definition": "stopped working because of age"
+        },
+        {
+            "id": 161,
+            "kind": "noun",
+            "unit": 4,
+            "word": "gardening",
+            "definition": "growing flowers and vegetables at home"
+        },
+        {
+            "id": 162,
+            "kind": "noun",
+            "unit": 4,
+            "word": "trainee",
+            "definition": "a person who is learning a job"
+        },
+        {
+            "id": 163,
+            "kind": "adjective",
+            "unit": 4,
+            "word": "nervous",
+            "definition": "worried or a little afraid"
+        },
+        {
+            "id": 164,
+            "kind": "noun",
+            "unit": 4,
+            "word": "facade",
+            "definition": "the front of a building"
+        },
+        {
+            "id": 165,
+            "kind": "noun",
+            "unit": 4,
+            "word": "manager",
+            "definition": "the person in charge of a team or business"
+        },
+        {
+            "id": 166,
+            "kind": "noun",
+            "unit": 4,
+            "word": "dealership",
+            "definition": "a shop that sells cars"
+        },
+        {
+            "id": 167,
+            "kind": "noun",
+            "unit": 4,
+            "word": "photography",
+            "definition": "taking pictures with a camera"
+        },
+        {
+            "id": 168,
+            "kind": "noun",
+            "unit": 4,
+            "word": "nephew",
+            "definition": "the son of your brother or sister"
+        },
+        {
+            "id": 169,
+            "kind": "noun",
+            "unit": 4,
+            "word": "niece",
+            "definition": "the daughter of your brother or sister"
+        },
+        {
+            "id": 170,
+            "kind": "adjective",
+            "unit": 4,
+            "word": "passionate",
+            "definition": "loving something very much"
+        },
+        {
+            "id": 171,
+            "kind": "adjective",
+            "unit": 4,
+            "word": "outgoing",
+            "definition": "friendly; likes meeting people"
+        },
+        {
+            "id": 172,
+            "kind": "noun",
+            "unit": 4,
+            "word": "athletic build",
+            "definition": "a fit body, like a sports player"
+        },
+        {
+            "id": 173,
+            "kind": "adjective",
+            "unit": 4,
+            "word": "impatient",
+            "definition": "not able to wait calmly"
+        },
+        {
+            "id": 174,
+            "kind": "noun",
+            "unit": 4,
+            "word": "muscular build",
+            "definition": "a body with big, strong muscles"
+        },
+        {
+            "id": 175,
+            "kind": "adjective",
+            "unit": 4,
+            "word": "blonde",
+            "definition": "with light yellow hair"
+        },
+        {
+            "id": 176,
+            "kind": "noun",
+            "unit": 4,
+            "word": "features",
+            "definition": "parts of the face, such as eyes and nose"
+        },
+        {
+            "id": 177,
+            "kind": "noun",
+            "unit": 5,
+            "word": "practical classes",
+            "definition": "lessons where you work with your hands"
+        },
+        {
+            "id": 178,
+            "kind": "noun",
+            "unit": 5,
+            "word": "theory classes",
+            "definition": "lessons where you learn ideas, not hands-on work"
+        },
+        {
+            "id": 179,
+            "kind": "noun",
+            "unit": 5,
+            "word": "classmate",
+            "definition": "a student who studies with you"
+        },
+        {
+            "id": 180,
+            "kind": "noun",
+            "unit": 5,
+            "word": "repairs",
+            "definition": "work to make broken things good again"
+        },
+        {
+            "id": 181,
+            "kind": "verb",
+            "unit": 5,
+            "word": "diagnose",
+            "definition": "to find out what the problem is"
+        },
+        {
+            "id": 182,
+            "kind": "noun",
+            "unit": 5,
+            "word": "automotive technician",
+            "definition": "a person who checks and repairs cars"
+        },
+        {
+            "id": 183,
+            "kind": "noun",
+            "unit": 5,
+            "word": "shift",
+            "definition": "the hours you work in one day"
+        },
+        {
+            "id": 184,
+            "kind": "noun",
+            "unit": 5,
+            "word": "mechanic",
+            "definition": "a person who repairs engines and machines"
+        },
+        {
+            "id": 185,
+            "kind": "noun",
+            "unit": 5,
+            "word": "marine engineering",
+            "definition": "the study of how to build and repair ships"
+        },
+        {
+            "id": 186,
+            "kind": "noun",
+            "unit": 5,
+            "word": "engine",
+            "definition": "the part that makes a car or ship move"
+        },
+        {
+            "id": 187,
+            "kind": "noun",
+            "unit": 5,
+            "word": "electricity",
+            "definition": "the power for lights and computers"
+        },
+        {
+            "id": 188,
+            "kind": "noun",
+            "unit": 5,
+            "word": "safety equipment",
+            "definition": "helmets, gloves and other things that protect you"
+        },
+        {
+            "id": 189,
+            "kind": "noun",
+            "unit": 5,
+            "word": "aquaculture",
+            "definition": "growing fish and plants in water"
+        },
+        {
+            "id": 190,
+            "kind": "noun",
+            "unit": 5,
+            "word": "fishing vessels",
+            "definition": "boats for people who catch sea animals to sell"
+        },
+        {
+            "id": 191,
+            "kind": "noun",
+            "unit": 5,
+            "word": "navigation",
+            "definition": "finding the right way at sea"
+        },
+        {
+            "id": 192,
+            "kind": "noun",
+            "unit": 5,
+            "word": "hammer",
+            "definition": "a tool for hitting nails"
+        },
+        {
+            "id": 193,
+            "kind": "noun",
+            "unit": 5,
+            "word": "saw",
+            "definition": "a tool with sharp teeth for cutting wood"
+        },
+        {
+            "id": 194,
+            "kind": "noun",
+            "unit": 5,
+            "word": "screwdriver",
+            "definition": "a tool for turning screws"
+        },
+        {
+            "id": 195,
+            "kind": "noun",
+            "unit": 5,
+            "word": "electric drill",
+            "definition": "a power tool that makes holes"
+        },
+        {
+            "id": 196,
+            "kind": "verb",
+            "unit": 5,
+            "word": "carve wood",
+            "definition": "to cut a shape from a piece of a tree"
+        },
+        {
+            "id": 197,
+            "kind": "noun",
+            "unit": 5,
+            "word": "measuring tape",
+            "definition": "a tool that shows how long something is"
+        },
+        {
+            "id": 198,
+            "kind": "noun",
+            "unit": 5,
+            "word": "nails",
+            "definition": "thin, sharp metal pieces that join wood"
+        },
+        {
+            "id": 199,
+            "kind": "noun",
+            "unit": 5,
+            "word": "noon",
+            "definition": "12 o’clock in the day"
+        },
+        {
+            "id": 200,
+            "kind": "adjective",
+            "unit": 5,
+            "word": "creative",
+            "definition": "good at making new things and ideas"
+        },
+        {
+            "id": 201,
+            "kind": "noun",
+            "unit": 5,
+            "word": "assignment",
+            "definition": "work your teacher gives you to do"
+        },
+        {
+            "id": 202,
+            "kind": "verb",
+            "unit": 5,
+            "word": "prepare",
+            "definition": "to get ready"
+        },
+        {
+            "id": 203,
+            "kind": "adjective",
+            "unit": 5,
+            "word": "female",
+            "definition": "a woman or a girl"
+        },
+        {
+            "id": 204,
+            "kind": "noun",
+            "unit": 5,
+            "word": "colleagues",
+            "definition": "people who work with you"
+        },
+        {
+            "id": 205,
+            "kind": "noun",
+            "unit": 5,
+            "word": "task",
+            "definition": "a piece of work to do"
+        },
+        {
+            "id": 206,
+            "kind": "verb",
+            "unit": 5,
+            "word": "oversee",
+            "definition": "to watch work and check it is done well"
+        },
+        {
+            "id": 207,
+            "kind": "noun",
+            "unit": 5,
+            "word": "supervisor",
+            "definition": "a person who checks other people’s work"
+        },
+        {
+            "id": 208,
+            "kind": "adjective",
+            "unit": 5,
+            "word": "technical",
+            "definition": "about machines, computers or how things work"
+        },
+        {
+            "id": 209,
+            "kind": "noun",
+            "unit": 5,
+            "word": "wind",
+            "definition": "air that moves outside"
+        },
+        {
+            "id": 210,
+            "kind": "noun",
+            "unit": 5,
+            "word": "vehicle",
+            "definition": "a car, bus or truck"
+        },
+        {
+            "id": 211,
+            "kind": "noun",
+            "unit": 5,
+            "word": "machines",
+            "definition": "things with moving parts that do work for us"
+        },
+        {
+            "id": 212,
+            "kind": "noun",
+            "unit": 5,
+            "word": "chisel",
+            "definition": "a metal tool for cutting shapes in wood"
+        },
+        {
+            "id": 213,
+            "kind": "verb",
+            "unit": 5,
+            "word": "fix",
+            "definition": "to make something work again"
+        },
+        {
+            "id": 214,
+            "kind": "noun",
+            "unit": 5,
+            "word": "carpentry workshop",
+            "definition": "a room where people make things from wood"
+        }
+    ],
+    "weeks": [
+        {
+            "pages": "1–13",
+            "title": "Meeting and Greeting",
+            "units": [
+                1
+            ],
+            "summary": "Say hello and introduce yourself",
+            "week_no": 1,
+            "end_date": "2026-12-31",
+            "start_date": "2026-12-27"
+        },
+        {
+            "pages": "14–25",
+            "title": "Meeting and Greeting",
+            "units": [
+                1
+            ],
+            "summary": "Ask questions and write about yourself",
+            "week_no": 2,
+            "end_date": "2027-01-07",
+            "start_date": "2027-01-03"
+        },
+        {
+            "pages": "27–39",
+            "title": "Jobs and Traits",
+            "units": [
+                2
+            ],
+            "summary": "Talk about jobs and people at work",
+            "week_no": 3,
+            "end_date": "2027-01-14",
+            "start_date": "2027-01-10"
+        },
+        {
+            "pages": "40–44, 46–52",
+            "title": "Jobs, then Safety",
+            "units": [
+                2,
+                3
+            ],
+            "summary": "Finish jobs. Start safety clothing",
+            "week_no": 4,
+            "end_date": "2027-01-21",
+            "start_date": "2027-01-17"
+        },
+        {
+            "pages": "53–67",
+            "title": "Safety and Precautions",
+            "units": [
+                3
+            ],
+            "summary": "Understand safety signs. Make requests",
+            "week_no": 5,
+            "end_date": "2027-01-28",
+            "start_date": "2027-01-24"
+        },
+        {
+            "pages": "68–71",
+            "title": "Safety rules and revision",
+            "units": [
+                3
+            ],
+            "summary": "Use must and should. Review Units 1–3",
+            "week_no": 6,
+            "end_date": "2027-02-04",
+            "start_date": "2027-01-31"
+        },
+        {
+            "pages": "73–78",
+            "title": "Midterm, then Personal Information",
+            "units": [
+                4
+            ],
+            "summary": "Take the midterm. Start Unit 4",
+            "week_no": 7,
+            "end_date": "2027-02-11",
+            "start_date": "2027-02-07"
+        },
+        {
+            "pages": "79–89",
+            "title": "Personal Information",
+            "units": [
+                4
+            ],
+            "summary": "Talk about yourself and your family",
+            "week_no": 8,
+            "end_date": "2027-02-18",
+            "start_date": "2027-02-14"
+        },
+        {
+            "pages": "90–98",
+            "title": "Personal Information",
+            "units": [
+                4
+            ],
+            "summary": "Describe people you know",
+            "week_no": 9,
+            "end_date": "2027-02-25",
+            "start_date": "2027-02-21"
+        },
+        {
+            "pages": "100–113",
+            "title": "Daily Work Routine",
+            "units": [
+                5
+            ],
+            "summary": "Read and talk about a day at work",
+            "week_no": 10,
+            "end_date": "2027-03-04",
+            "start_date": "2027-02-28"
+        },
+        {
+            "pages": "114–122",
+            "title": "Daily Work Routine",
+            "units": [
+                5
+            ],
+            "summary": "Tell the time. Talk about your day",
+            "week_no": 11,
+            "end_date": "2027-03-11",
+            "start_date": "2027-03-07"
+        },
+        {
+            "pages": "123",
+            "title": "Routine writing and revision",
+            "units": [
+                5
+            ],
+            "summary": "Write about a routine. Review Units 1–5",
+            "week_no": 12,
+            "end_date": "2027-03-18",
+            "start_date": "2027-03-14"
+        },
+        {
+            "pages": null,
+            "title": "Level Exit Exam",
+            "units": [
+            ],
+            "summary": "Take the written exam",
+            "week_no": 13,
+            "end_date": "2027-03-25",
+            "start_date": "2027-03-21"
+        },
+        {
+            "pages": null,
+            "title": "Exam make-up",
+            "units": [
+            ],
+            "summary": "For students with a make-up exam",
+            "week_no": 14,
+            "end_date": "2027-04-01",
+            "start_date": "2027-03-28"
+        }
+    ],
+    "events": [
+        {
+            "id": 1,
+            "kind": "exam",
+            "title": "Written midterm",
+            "end_date": "2027-02-11",
+            "start_date": "2027-02-07",
+            "component_id": "mte"
+        },
+        {
+            "id": 2,
+            "kind": "makeup",
+            "title": "Midterm make-up",
+            "end_date": "2027-02-18",
+            "start_date": "2027-02-14",
+            "component_id": "mte"
+        },
+        {
+            "id": 3,
+            "kind": "exam",
+            "title": "CA oral",
+            "end_date": "2027-02-25",
+            "start_date": "2027-02-14",
+            "component_id": "ca_oral"
+        },
+        {
+            "id": 4,
+            "kind": "exam",
+            "title": "LEE oral",
+            "end_date": "2027-03-18",
+            "start_date": "2027-03-07",
+            "component_id": "lee_oral"
+        },
+        {
+            "id": 5,
+            "kind": "exam",
+            "title": "LEE written",
+            "end_date": "2027-03-22",
+            "start_date": "2027-03-22",
+            "component_id": "lee_written"
+        },
+        {
+            "id": 6,
+            "kind": "makeup",
+            "title": "LEE make-up",
+            "end_date": "2027-03-30",
+            "start_date": "2027-03-30",
+            "component_id": "lee_written"
+        }
+    ],
+    "rubric": [
+        {
+            "mark": 5,
+            "name": "Outstanding",
+            "description": "Clear, well-organized, strong understanding of topic, wide range of vocabulary, complex grammar, few to no errors"
+        },
+        {
+            "mark": 4,
+            "name": "Very Good",
+            "description": "Mostly clear and well-organized, good range of vocabulary, complex grammar, minor errors"
+        },
+        {
+            "mark": 3,
+            "name": "Good",
+            "description": "Somewhat clear and organized, basic range of vocabulary, some errors, fairly coherent, noticeable lapses"
+        },
+        {
+            "mark": 2,
+            "name": "Satisfactory",
+            "description": "Lacks clarity and organization, limited vocabulary, frequent errors, lacks coherence, significant lapses"
+        },
+        {
+            "mark": 1,
+            "name": "Limited",
+            "description": "Unclear and poorly organized, very limited vocabulary, numerous errors, incoherent, significant impediment to understanding"
+        }
+    ],
+    "lessons": [
+        {
+            "id": 1,
+            "task": "Listen to Fatima. Complete her information.",
+            "pages": "1–3",
+            "skill": "listening",
+            "title": "Introduce yourself",
+            "week_no": 1,
+            "outcomes": [
+                "L3",
+                "S2",
+                "G3",
+                "L1"
+            ],
+            "position": 1,
+            "pre_task": "Choose 3 topics. Tell your partner about you.",
+            "language_focus": "My name is… I am from… Can you hear b and p?"
+        },
+        {
+            "id": 2,
+            "task": "Read the text. Choose True or False.",
+            "pages": "4–6",
+            "skill": "reading",
+            "title": "Meeting new people",
+            "week_no": 1,
+            "outcomes": [
+                "R2",
+                "R3",
+                "S1"
+            ],
+            "position": 2,
+            "pre_task": "Match each greeting with a situation.",
+            "language_focus": "Good morning. Nice to meet you."
+        },
+        {
+            "id": 3,
+            "task": "Read. Match each greeting with a country.",
+            "pages": "7–11",
+            "skill": "reading",
+            "title": "Hello around the world",
+            "week_no": 1,
+            "outcomes": [
+                "R4",
+                "R5",
+                "L2"
+            ],
+            "position": 3,
+            "pre_task": "Tell your partner: How do people greet in Oman?",
+            "language_focus": "Guess new words from the text."
+        },
+        {
+            "id": 4,
+            "task": "Listen to the tips. Complete the missing words.",
+            "pages": "12–13",
+            "skill": "listening",
+            "title": "A good first impression",
+            "week_no": 1,
+            "outcomes": [
+                "L2",
+                "S1",
+                "W1"
+            ],
+            "position": 4,
+            "pre_task": "Say 2 things you do when you meet a new person.",
+            "language_focus": "Write the tips. Check capital letters and full stops."
+        },
+        {
+            "id": 5,
+            "task": "Ask 3 classmates 4 questions. Write the answers.",
+            "pages": "14–15",
+            "skill": "grammar",
+            "title": "Question words",
+            "week_no": 2,
+            "outcomes": [
+                "G1",
+                "S1"
+            ],
+            "position": 1,
+            "pre_task": "Look at an answer. Guess the question.",
+            "language_focus": "Who? What? When? Where?"
+        },
+        {
+            "id": 6,
+            "task": "Write 3–4 sentences about you and a friend.",
+            "pages": "16–17, 20–21",
+            "skill": "grammar",
+            "title": "I am, you are, she is",
+            "week_no": 2,
+            "outcomes": [
+                "G2",
+                "G3",
+                "W3"
+            ],
+            "position": 2,
+            "pre_task": "Point to people in class. Say he, she or they.",
+            "language_focus": "I am. She is not. Are they?"
+        },
+        {
+            "id": 7,
+            "task": "Correct the sentences with a partner.",
+            "pages": "18–19",
+            "skill": "writing",
+            "title": "Punctuation",
+            "week_no": 2,
+            "outcomes": [
+                "W1"
+            ],
+            "position": 3,
+            "pre_task": "Find the mistakes in one sentence.",
+            "language_focus": "A . , ? ’"
+        },
+        {
+            "id": 8,
+            "task": "Write a short dialogue. Ask 2 questions.",
+            "pages": "22–23",
+            "skill": "writing",
+            "title": "Write a dialogue",
+            "week_no": 2,
+            "outcomes": [
+                "W1",
+                "W3",
+                "S1"
+            ],
+            "position": 4,
+            "pre_task": "Say hello to a new classmate.",
+            "language_focus": "What is your name? Where are you from?"
+        },
+        {
+            "id": 9,
+            "task": "Listen. Then order food with your partner.",
+            "pages": "24–25",
+            "skill": "speaking",
+            "title": "In a café",
+            "week_no": 2,
+            "outcomes": [
+                "S1",
+                "S3",
+                "L2",
+                "R5"
+            ],
+            "position": 5,
+            "pre_task": "Read the menu. Choose your food and drink.",
+            "language_focus": "How much is…? Can I have…, please?"
+        },
+        {
+            "id": 10,
+            "task": "Listen to John. Answer the questions.",
+            "pages": "27–28",
+            "skill": "listening",
+            "title": "Jobs in my family",
+            "week_no": 3,
+            "outcomes": [
+                "L5",
+                "S4",
+                "G4"
+            ],
+            "position": 1,
+            "pre_task": "Tell the class about jobs in your family.",
+            "language_focus": "My father is a teacher. He is kind."
+        },
+        {
+            "id": 11,
+            "task": "Read about Shamis and Lara. Choose True or False.",
+            "pages": "29–31",
+            "skill": "reading",
+            "title": "Two people at work",
+            "week_no": 3,
+            "outcomes": [
+                "R3",
+                "R5",
+                "S4"
+            ],
+            "position": 2,
+            "pre_task": "Look at the pictures. Guess their jobs.",
+            "language_focus": "Write new job words in your vocabulary log."
+        },
+        {
+            "id": 12,
+            "task": "Read about Li Wei. Then listen to his phone calls.",
+            "pages": "32–34",
+            "skill": "reading",
+            "title": "A man with nine jobs",
+            "week_no": 3,
+            "outcomes": [
+                "R2",
+                "R4",
+                "L4"
+            ],
+            "position": 3,
+            "pre_task": "Match the pictures with the sentences.",
+            "language_focus": "Morning, afternoon, evening"
+        },
+        {
+            "id": 13,
+            "task": "Listen to Sarah. Choose the correct answer.",
+            "pages": "35",
+            "skill": "listening",
+            "title": "Sarah’s job",
+            "week_no": 3,
+            "outcomes": [
+                "L5",
+                "L2"
+            ],
+            "position": 4,
+            "pre_task": "Guess: What does an engineer do?",
+            "language_focus": "Words for skills and traits"
+        },
+        {
+            "id": 14,
+            "task": "Read the job advert and two letters. Find the information.",
+            "pages": "36–39",
+            "skill": "reading",
+            "title": "Get a job",
+            "week_no": 3,
+            "outcomes": [
+                "R5",
+                "R7",
+                "W3",
+                "G4"
+            ],
+            "position": 5,
+            "pre_task": "Say what job you want after college.",
+            "language_focus": "I am a… I want to be an…"
+        },
+        {
+            "id": 15,
+            "task": "Complete a conversation with your partner.",
+            "pages": "40–41",
+            "skill": "grammar",
+            "title": "A, an, the",
+            "week_no": 4,
+            "outcomes": [
+                "G4"
+            ],
+            "position": 1,
+            "pre_task": "Say the jobs you know. Use a or an.",
+            "language_focus": "a chef, an engineer, the college"
+        },
+        {
+            "id": 16,
+            "task": "Choose a secret job. Your partner asks questions.",
+            "pages": "42–44",
+            "skill": "speaking",
+            "title": "What’s my job?",
+            "week_no": 4,
+            "outcomes": [
+                "S4",
+                "W2"
+            ],
+            "position": 2,
+            "pre_task": "Put the letters in order. Find the jobs.",
+            "language_focus": "A nurse should be kind."
+        },
+        {
+            "id": 17,
+            "task": "Listen to Ahmed. Choose the correct answer.",
+            "pages": "46–49",
+            "skill": "listening",
+            "title": "Protective clothing",
+            "week_no": 4,
+            "outcomes": [
+                "L5",
+                "W4",
+                "G5"
+            ],
+            "position": 3,
+            "pre_task": "Match the clothing with body parts.",
+            "language_focus": "I wear gloves. They protect my hands."
+        },
+        {
+            "id": 18,
+            "task": "Read the text. Answer the questions.",
+            "pages": "50–52",
+            "skill": "reading",
+            "title": "Types of clothing",
+            "week_no": 4,
+            "outcomes": [
+                "R5",
+                "R9"
+            ],
+            "position": 4,
+            "pre_task": "Sort clothes: formal, casual, protective.",
+            "language_focus": "Words with the same or opposite meaning"
+        },
+        {
+            "id": 19,
+            "task": "Listen to Sara. Find the correct signs.",
+            "pages": "53–55",
+            "skill": "listening",
+            "title": "Safety signs",
+            "week_no": 5,
+            "outcomes": [
+                "L5",
+                "L6",
+                "R1"
+            ],
+            "position": 1,
+            "pre_task": "Look at the signs. Guess the meaning.",
+            "language_focus": "Danger. Warning. No smoking."
+        },
+        {
+            "id": 20,
+            "task": "Read about Ali. Answer the questions.",
+            "pages": "56–58",
+            "skill": "reading",
+            "title": "Ali in the workshop",
+            "week_no": 5,
+            "outcomes": [
+                "R5",
+                "R6",
+                "G6"
+            ],
+            "position": 2,
+            "pre_task": "Name 3 things you wear in a workshop.",
+            "language_focus": "He must wear goggles."
+        },
+        {
+            "id": 21,
+            "task": "Listen and complete the safety announcement.",
+            "pages": "59–62",
+            "skill": "reading",
+            "title": "Safety at sea",
+            "week_no": 5,
+            "outcomes": [
+                "R4",
+                "L2",
+                "W5"
+            ],
+            "position": 3,
+            "pre_task": "Match the sea safety words and meanings.",
+            "language_focus": "Write 3 safety instructions: Wear a lifejacket."
+        },
+        {
+            "id": 22,
+            "task": "Role play: ask for help and answer.",
+            "pages": "63–67",
+            "skill": "speaking",
+            "title": "Make a request",
+            "week_no": 5,
+            "outcomes": [
+                "S1",
+                "S5"
+            ],
+            "position": 4,
+            "pre_task": "Look at the pictures. What does each person need?",
+            "language_focus": "Could you help me, please? Certainly."
+        },
+        {
+            "id": 23,
+            "task": "Sort the words: singular or plural.",
+            "pages": "68–69",
+            "skill": "grammar",
+            "title": "One or more than one",
+            "week_no": 6,
+            "outcomes": [
+                "G5",
+                "W4"
+            ],
+            "position": 1,
+            "pre_task": "Look around. Name one thing and two things.",
+            "language_focus": "a boot, two boots, one foot, two feet"
+        },
+        {
+            "id": 24,
+            "task": "Write a rule for each sign.",
+            "pages": "70–71",
+            "skill": "writing",
+            "title": "Workshop rules",
+            "week_no": 6,
+            "outcomes": [
+                "G6",
+                "W5",
+                "R1"
+            ],
+            "position": 2,
+            "pre_task": "Sort the signs: workshop or road.",
+            "language_focus": "You must… You mustn’t… You should…"
+        },
+        {
+            "id": 25,
+            "task": "Work in groups. Go to 4 stations: listen, read, speak, write.",
+            "pages": "1–71",
+            "skill": "revision",
+            "title": "Revision: Units 1–3",
+            "week_no": 6,
+            "outcomes": [
+                "R10",
+                "G1",
+                "G2",
+                "G3",
+                "G4",
+                "L5",
+                "R5",
+                "S5",
+                "W3"
+            ],
+            "position": 3,
+            "pre_task": "Choose 3 things to practise.",
+            "language_focus": "Check your mistakes. Read one easy book at home."
+        },
+        {
+            "id": 26,
+            "task": "Listen to three people. Complete the tasks.",
+            "pages": "73–76",
+            "skill": "listening",
+            "title": "People and their lives",
+            "week_no": 7,
+            "outcomes": [
+                "L7",
+                "L4",
+                "W3",
+                "G8"
+            ],
+            "position": 1,
+            "pre_task": "Match the words with the meanings.",
+            "language_focus": "He is 25. He works in Shinas."
+        },
+        {
+            "id": 27,
+            "task": "Read about the team. Find the information.",
+            "pages": "77–78",
+            "skill": "reading",
+            "title": "Meet the new team",
+            "week_no": 7,
+            "outcomes": [
+                "R7",
+                "R5",
+                "G8",
+                "S4"
+            ],
+            "position": 2,
+            "pre_task": "Read for 30 seconds. What is the text about?",
+            "language_focus": "She studies. She helps customers."
+        },
+        {
+            "id": 28,
+            "task": "Tell the class about your partner.",
+            "pages": "79",
+            "skill": "grammar",
+            "title": "Present simple",
+            "week_no": 8,
+            "outcomes": [
+                "G8"
+            ],
+            "position": 1,
+            "pre_task": "Say 2 things you do every day.",
+            "language_focus": "I work. He works. She doesn’t work."
+        },
+        {
+            "id": 29,
+            "task": "Complete a form about you. Then write sentences.",
+            "pages": "80–81",
+            "skill": "writing",
+            "title": "Complete a form",
+            "week_no": 8,
+            "outcomes": [
+                "R8",
+                "W6"
+            ],
+            "position": 2,
+            "pre_task": "Read Yousef’s form. Find his job.",
+            "language_focus": "He was born in… He works as a…"
+        },
+        {
+            "id": 30,
+            "task": "Ask your partner questions. Complete the form.",
+            "pages": "82–84",
+            "skill": "speaking",
+            "title": "Interview your partner",
+            "week_no": 8,
+            "outcomes": [
+                "S6",
+                "G7"
+            ],
+            "position": 3,
+            "pre_task": "Match the words: hobby, skill, goal.",
+            "language_focus": "me, you, him, her, them"
+        },
+        {
+            "id": 31,
+            "task": "Listen to Omar. Complete his family tree.",
+            "pages": "85–89",
+            "skill": "listening",
+            "title": "Family tree",
+            "week_no": 8,
+            "outcomes": [
+                "L7",
+                "L6",
+                "G7"
+            ],
+            "position": 4,
+            "pre_task": "Say your family words: aunt, uncle, cousin.",
+            "language_focus": "Omar’s father, Omar’s sister"
+        },
+        {
+            "id": 32,
+            "task": "Read the story. Choose the correct answer.",
+            "pages": "90–93",
+            "skill": "reading",
+            "title": "First day at work",
+            "week_no": 9,
+            "outcomes": [
+                "R5",
+                "R6",
+                "R9"
+            ],
+            "position": 1,
+            "pre_task": "Look at the picture. How does Ahmed feel?",
+            "language_focus": "Words with the same or opposite meaning"
+        },
+        {
+            "id": 33,
+            "task": "Complete a dialogue. Act it with a partner.",
+            "pages": "94–95",
+            "skill": "grammar",
+            "title": "My, his, her",
+            "week_no": 9,
+            "outcomes": [
+                "G7"
+            ],
+            "position": 2,
+            "pre_task": "Ask: Whose bag is this?",
+            "language_focus": "my, his, her, their – me, him, her, them"
+        },
+        {
+            "id": 34,
+            "task": "Read about Sami. Write a similar text about you.",
+            "pages": "96–98",
+            "skill": "writing",
+            "title": "Describe a person",
+            "week_no": 9,
+            "outcomes": [
+                "W6",
+                "W1",
+                "R5"
+            ],
+            "position": 3,
+            "pre_task": "Match the pictures with the descriptions.",
+            "language_focus": "He is tall. He has short hair. He is friendly."
+        },
+        {
+            "id": 35,
+            "task": "Describe the person. Your group listens and guesses.",
+            "pages": "96–98",
+            "skill": "speaking",
+            "title": "Who is it?",
+            "week_no": 9,
+            "outcomes": [
+                "S6",
+                "L7"
+            ],
+            "position": 4,
+            "pre_task": "Think of a person the class knows.",
+            "language_focus": "She is… She has… She likes…"
+        },
+        {
+            "id": 36,
+            "task": "Read. Match the headings with the text.",
+            "pages": "100–102",
+            "skill": "reading",
+            "title": "Hamzah’s day",
+            "week_no": 10,
+            "outcomes": [
+                "R2",
+                "R7",
+                "G8"
+            ],
+            "position": 1,
+            "pre_task": "Tell your partner when you wake up.",
+            "language_focus": "He wakes up. He goes. He studies."
+        },
+        {
+            "id": 37,
+            "task": "Listen to Maha. Complete the sentences.",
+            "pages": "103",
+            "skill": "listening",
+            "title": "Maha’s day",
+            "week_no": 10,
+            "outcomes": [
+                "L8",
+                "L4"
+            ],
+            "position": 2,
+            "pre_task": "Match the words with the meanings.",
+            "language_focus": "at 6:00, in the morning"
+        },
+        {
+            "id": 38,
+            "task": "Read about Sarah’s day. Answer the questions.",
+            "pages": "104–105",
+            "skill": "reading",
+            "title": "An electrical engineer",
+            "week_no": 10,
+            "outcomes": [
+                "R5",
+                "R4",
+                "S7"
+            ],
+            "position": 3,
+            "pre_task": "Guess: What does the engineer do first?",
+            "language_focus": "First, next, then, finally"
+        },
+        {
+            "id": 39,
+            "task": "Listen to Saleh. Choose the correct answer.",
+            "pages": "106–108",
+            "skill": "listening",
+            "title": "Marine engineering",
+            "week_no": 10,
+            "outcomes": [
+                "L8",
+                "L2"
+            ],
+            "position": 4,
+            "pre_task": "Match the words with the meanings.",
+            "language_focus": "He studies. He learns. He uses."
+        },
+        {
+            "id": 40,
+            "task": "Read, then ask your partner about Nabeel’s day.",
+            "pages": "109–113",
+            "skill": "speaking",
+            "title": "A carpenter at work",
+            "week_no": 10,
+            "outcomes": [
+                "R8",
+                "S7",
+                "G9",
+                "W7"
+            ],
+            "position": 5,
+            "pre_task": "Match the tools with the pictures.",
+            "language_focus": "What time does he start? He usually starts at 7:00."
+        },
+        {
+            "id": 41,
+            "task": "Ask your group: How often do you…?",
+            "pages": "114–115",
+            "skill": "grammar",
+            "title": "Always, usually, never",
+            "week_no": 11,
+            "outcomes": [
+                "G8",
+                "G9"
+            ],
+            "position": 1,
+            "pre_task": "Say one thing you always do.",
+            "language_focus": "I always wake up early. I never drive to college."
+        },
+        {
+            "id": 42,
+            "task": "Listen to your partner. Write the times.",
+            "pages": "116–118",
+            "skill": "listening",
+            "title": "What time is it?",
+            "week_no": 11,
+            "outcomes": [
+                "L4",
+                "S3"
+            ],
+            "position": 2,
+            "pre_task": "Draw a clock. Your partner says the time.",
+            "language_focus": "at 7:00, in the morning, on Sunday"
+        },
+        {
+            "id": 43,
+            "task": "Write a short paragraph about your day.",
+            "pages": "119–120",
+            "skill": "writing",
+            "title": "My routine",
+            "week_no": 11,
+            "outcomes": [
+                "W7",
+                "G9"
+            ],
+            "position": 3,
+            "pre_task": "Put your day in order.",
+            "language_focus": "First, next, after that, then, finally"
+        },
+        {
+            "id": 44,
+            "task": "Give a stand-up talk about Majid’s day.",
+            "pages": "121–122",
+            "skill": "speaking",
+            "title": "Talk about a routine",
+            "week_no": 11,
+            "outcomes": [
+                "S7",
+                "R5",
+                "L8"
+            ],
+            "position": 4,
+            "pre_task": "Read about Wafa’s day. Answer the questions.",
+            "language_focus": "He usually… Then he…"
+        },
+        {
+            "id": 45,
+            "task": "Write 75–100 words about Majid’s day.",
+            "pages": "123",
+            "skill": "writing",
+            "title": "Majid’s day",
+            "week_no": 12,
+            "outcomes": [
+                "W7",
+                "G8",
+                "G9"
+            ],
+            "position": 1,
+            "pre_task": "Look at the 12 pictures. Say what Majid does.",
+            "language_focus": "Check verbs with he: wakes, goes, works"
+        },
+        {
+            "id": 46,
+            "task": "Work in groups. Go to 4 stations: listen, read, speak, write.",
+            "pages": "1–123",
+            "skill": "revision",
+            "title": "Revision: Units 1–5",
+            "week_no": 12,
+            "outcomes": [
+                "G6",
+                "G7",
+                "L7",
+                "L8",
+                "R7",
+                "R9",
+                "S7",
+                "W6"
+            ],
+            "position": 2,
+            "pre_task": "Choose 3 things to practise.",
+            "language_focus": "Check your mistakes. Ask your teacher."
+        }
+    ],
+    "outcomes": [
+        {
+            "code": "G1",
+            "skill": "grammar",
+            "can_do": "I can understand question words: who, what, when, where."
+        },
+        {
+            "code": "G2",
+            "skill": "grammar",
+            "can_do": "I can use I, you, he, she, it, we and they."
+        },
+        {
+            "code": "G3",
+            "skill": "grammar",
+            "can_do": "I can use am, is and are."
+        },
+        {
+            "code": "G4",
+            "skill": "grammar",
+            "can_do": "I can use a, an and the."
+        },
+        {
+            "code": "G5",
+            "skill": "grammar",
+            "can_do": "I can say one or more than one: a boot, two boots."
+        },
+        {
+            "code": "G6",
+            "skill": "grammar",
+            "can_do": "I can use must, mustn’t, should and shouldn’t."
+        },
+        {
+            "code": "G7",
+            "skill": "grammar",
+            "can_do": "I can use me, him, her, them and ’s (Ali’s job)."
+        },
+        {
+            "code": "G8",
+            "skill": "grammar",
+            "can_do": "I can use the present simple: He works. Does he work?"
+        },
+        {
+            "code": "G9",
+            "skill": "grammar",
+            "can_do": "I can use always, usually, sometimes and never."
+        },
+        {
+            "code": "L1",
+            "skill": "listening",
+            "can_do": "I can hear the difference between similar sounds."
+        },
+        {
+            "code": "L2",
+            "skill": "listening",
+            "can_do": "I can guess new words when I listen."
+        },
+        {
+            "code": "L3",
+            "skill": "listening",
+            "can_do": "I can understand people when they introduce someone."
+        },
+        {
+            "code": "L4",
+            "skill": "listening",
+            "can_do": "I can understand times, dates, weather and seasons."
+        },
+        {
+            "code": "L5",
+            "skill": "listening",
+            "can_do": "I can understand a talk about jobs and protective clothing."
+        },
+        {
+            "code": "L6",
+            "skill": "listening",
+            "can_do": "I can listen and complete a table."
+        },
+        {
+            "code": "L7",
+            "skill": "listening",
+            "can_do": "I can understand personal information and family words."
+        },
+        {
+            "code": "L8",
+            "skill": "listening",
+            "can_do": "I can understand a talk about a routine."
+        },
+        {
+            "code": "R1",
+            "skill": "reading",
+            "can_do": "I can read signs and labels."
+        },
+        {
+            "code": "R2",
+            "skill": "reading",
+            "can_do": "I can use reading steps to find the main ideas."
+        },
+        {
+            "code": "R3",
+            "skill": "reading",
+            "can_do": "I can write new words in my vocabulary log."
+        },
+        {
+            "code": "R4",
+            "skill": "reading",
+            "can_do": "I can guess new words from the text."
+        },
+        {
+            "code": "R5",
+            "skill": "reading",
+            "can_do": "I can find information in a short text."
+        },
+        {
+            "code": "R6",
+            "skill": "reading",
+            "can_do": "I can say who “he” or “they” is in a text."
+        },
+        {
+            "code": "R7",
+            "skill": "reading",
+            "can_do": "I can find the topic of a text."
+        },
+        {
+            "code": "R8",
+            "skill": "reading",
+            "can_do": "I can read and complete a table."
+        },
+        {
+            "code": "R9",
+            "skill": "reading",
+            "can_do": "I can find words with the same or opposite meaning."
+        },
+        {
+            "code": "R10",
+            "skill": "reading",
+            "can_do": "I can read easy books outside class."
+        },
+        {
+            "code": "S1",
+            "skill": "speaking",
+            "can_do": "I can greet people and answer politely."
+        },
+        {
+            "code": "S2",
+            "skill": "speaking",
+            "can_do": "I can introduce myself in a stand-up talk."
+        },
+        {
+            "code": "S3",
+            "skill": "speaking",
+            "can_do": "I can say numbers, times and dates."
+        },
+        {
+            "code": "S4",
+            "skill": "speaking",
+            "can_do": "I can talk about nationalities, languages and jobs."
+        },
+        {
+            "code": "S5",
+            "skill": "speaking",
+            "can_do": "I can present safety signs and protective clothing."
+        },
+        {
+            "code": "S6",
+            "skill": "speaking",
+            "can_do": "I can give a talk about a person I know."
+        },
+        {
+            "code": "S7",
+            "skill": "speaking",
+            "can_do": "I can describe a daily routine or a work routine."
+        },
+        {
+            "code": "W1",
+            "skill": "writing",
+            "can_do": "I can use capital letters, full stops, commas and question marks."
+        },
+        {
+            "code": "W2",
+            "skill": "writing",
+            "can_do": "I can put letters in order to make words."
+        },
+        {
+            "code": "W3",
+            "skill": "writing",
+            "can_do": "I can put words in order to make sentences."
+        },
+        {
+            "code": "W4",
+            "skill": "writing",
+            "can_do": "I can write short sentences about protective clothing."
+        },
+        {
+            "code": "W5",
+            "skill": "writing",
+            "can_do": "I can write instructions for safety signs."
+        },
+        {
+            "code": "W6",
+            "skill": "writing",
+            "can_do": "I can write 75–100 words about a person I know."
+        },
+        {
+            "code": "W7",
+            "skill": "writing",
+            "can_do": "I can write 75–100 words about a routine."
+        }
+    ],
+    "settings": {
+        "term": "Term 2, 2026–2027",
+        "level": "Level One",
+        "title": "Level One English Preparatory Programme",
+        "college": "Shinas Vocational College",
+        "pass_mark": 50,
+        "programme": "foundation",
+        "coursebook": "English for Vocational Education 1",
+        "hours_per_week": 15,
+        "instructor_name": "Ms. Maha Mahfoud AlShamsi"
+    },
+    "components": [
+        {
+            "id": "mte",
+            "title": "Written midterm",
+            "covers": "Units 1–3",
+            "weight": 25,
+            "details": "At college",
+            "position": 1,
+            "parent_id": null
+        },
+        {
+            "id": "ca_oral",
+            "title": "CA oral (midterm)",
+            "covers": "Body parts and safety",
+            "weight": 10,
+            "details": "You give a PowerPoint talk, alone",
+            "position": 2,
+            "parent_id": null
+        },
+        {
+            "id": "learning",
+            "title": "Learning skills",
+            "covers": "All term",
+            "weight": 15,
+            "details": "Your work in class",
+            "position": 3,
+            "parent_id": null
+        },
+        {
+            "id": "ls_writing",
+            "title": "In-class writing",
+            "covers": "Class topics",
+            "weight": 5,
+            "details": "You write in class",
+            "position": 4,
+            "parent_id": "learning"
+        },
+        {
+            "id": "ls_part",
+            "title": "Participation",
+            "covers": "Every lesson",
+            "weight": 5,
+            "details": "You join in and work with your group",
+            "position": 5,
+            "parent_id": "learning"
+        },
+        {
+            "id": "ls_speaking",
+            "title": "Speaking activity",
+            "covers": "Greetings, people or a text you choose",
+            "weight": 5,
+            "details": "You give a stand-up talk",
+            "position": 6,
+            "parent_id": "learning"
+        },
+        {
+            "id": "lee_oral",
+            "title": "LEE oral",
+            "covers": "A job you want: duties, times, place, traits, tools",
+            "weight": 15,
+            "details": "You give a talk, alone",
+            "position": 7,
+            "parent_id": null
+        },
+        {
+            "id": "lee_written",
+            "title": "LEE written",
+            "covers": "Units 1–5",
+            "weight": 35,
+            "details": "At college",
+            "position": 8,
+            "parent_id": null
+        }
+    ]
+}

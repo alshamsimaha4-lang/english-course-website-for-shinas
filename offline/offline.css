@@ -1,0 +1,6 @@
+@import "../src/app/globals.css";
+@font-face { font-family: "Lexend Variable"; font-weight: 100 900; font-display: swap; src: url("../node_modules/@fontsource-variable/lexend/files/lexend-latin-wght-normal.woff2") format("woff2-variations"); }
+#root { flex: 1; display: flex; flex-direction: column; }
+html.big { font-size: clamp(21px, 0.6vw + 17px, 32px); }
+.tools { display: flex; gap: .5rem; }
+.tools a { text-decoration: none; }

@@ -8,7 +8,7 @@ import { FeedbackView } from "./feedback";
 const icons = { sentences: Briefcase, safety: HardHat, person: User, routine: Sun };
 
 /** The student plans, writes, gets feedback, then corrects the same text and checks it again. */
-export function Tutor({ left }: { left: number }) {
+export function Tutor({ left = Infinity }: { left?: number }) {
   const [task, setTask] = useState<TaskId | null>(null);
   const [text, setText] = useState("");
   const [result, setResult] = useState<Submission | null>(null);
@@ -89,7 +89,7 @@ export function Tutor({ left }: { left: number }) {
                 <input type="file" className="sr" disabled={checking || reading} onChange={(e) => openFile(e.target)}
                   accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
               </label>
-              <span>{left > 0 ? `${left} ${left === 1 ? "check" : "checks"} left today` : "No checks left today. Come back tomorrow."}</span>
+              {left !== Infinity && <span>{left > 0 ? `${left} ${left === 1 ? "check" : "checks"} left today` : "No checks left today. Come back tomorrow."}</span>}
             </div>
             {error && <p role="alert" className="msg bad"><TriangleAlert aria-hidden />{error}</p>}
           </section>

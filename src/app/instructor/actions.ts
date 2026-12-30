@@ -4,34 +4,18 @@ import type { FormState } from "@/app/actions";
 import { requireRole } from "@/lib/auth";
 import { getPlan } from "@/lib/course";
 import { isIsoDate } from "@/lib/dates";
+import { readDates } from "@/lib/dates-form";
 import { userClient } from "@/lib/supabase";
 
 export async function saveDates(_: FormState, form: FormData): Promise<FormState> {
   await requireRole("instructor");
   const { weeks, events } = await getPlan();
-  const read = (key: string, label: string) => {
-    const start_date = form.get(`${key}-start`);
-    const end_date = form.get(`${key}-end`);
-    if (!isIsoDate(start_date) || !isIsoDate(end_date)) throw new Error(`${label}: fill in both dates.`);
-    if (end_date < start_date) throw new Error(`${label}: the last day is before the first day.`);
-    return { start_date, end_date };
-  };
   try {
-    const w = weeks.map((x) => ({ week_no: x.week_no, ...read(`week-${x.week_no}`, `Week ${x.week_no}`) }));
-    for (let i = 1; i < w.length; i++) {
-      if (w[i].start_date <= w[i - 1].end_date) {
-        throw new Error(`Week ${w[i].week_no} starts before Week ${w[i - 1].week_no} ends.`);
-      }
-    }
-    const e = events.map((x) => ({ id: x.id, title: x.title, ...read(`event-${x.id}`, x.title) }));
+    const { weeks: w, events: e, warning } = readDates(form, weeks, events);
     const { error } = await (await userClient()).rpc("save_dates", { p_weeks: w, p_events: e });
     if (error) throw new Error("The dates were not saved. Please try again.");
     revalidatePath("/", "layout");
-    const lost = e.filter((x) => !w.some((y) => x.start_date <= y.end_date && x.end_date >= y.start_date));
-    return {
-      ok: "Saved. The weekly plan and assessment page are updated." +
-        (lost.length ? ` Not inside any week: ${lost.map((x) => x.title).join(", ")}. Please check.` : ""),
-    };
+    return { ok: `Saved. The weekly plan and assessment page are updated.${warning}` };
   } catch (err) {
     return { error: err instanceof Error ? err.message : "The dates were not saved." };
   }

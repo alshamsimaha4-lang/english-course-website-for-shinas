@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "offline": "node offline/build.mjs",
     "account": "node --env-file=site.env scripts/create-account.mjs",
     "backup": "node --env-file=site.env scripts/backup.mjs"
   },
@@ -24,6 +25,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "supabase": "^3.8.0",
